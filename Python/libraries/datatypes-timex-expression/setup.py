@@ -11,7 +11,7 @@ def read(fname):
 
 
 NAME = 'datatypes_timex_expression_genesys'
-VERSION = '1.1.50'
+VERSION = '1.1.51a0'
 REQUIRES = []
 
 setup(

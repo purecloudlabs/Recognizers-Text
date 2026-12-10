@@ -5,7 +5,7 @@ from setuptools import find_packages, setup
 
 
 NAME = "recognizers-text-genesys"
-VERSION = "1.1.50"
+VERSION = "1.1.51a0"
 REQUIRES = ['emoji==1.1.0', 'multipledispatch']
 
 setup(

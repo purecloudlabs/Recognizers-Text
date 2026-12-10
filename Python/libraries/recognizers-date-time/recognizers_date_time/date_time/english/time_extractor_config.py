@@ -126,6 +126,8 @@ class EnglishTimeExtractorConfiguration(TimeExtractorConfiguration):
             RegExpUtility.get_safe_reg_exp(EnglishDateTime.TimeRegex10),
             RegExpUtility.get_safe_reg_exp(EnglishDateTime.TimeRegex11),
             RegExpUtility.get_safe_reg_exp(EnglishDateTime.ConnectNumRegex),
+            RegExpUtility.get_safe_reg_exp(EnglishDateTime.SpacedTimeRegex),
+            RegExpUtility.get_safe_reg_exp(EnglishDateTime.SpacedTimeNoDescRegex),
         ]
         self._at_regex: Pattern = RegExpUtility.get_safe_reg_exp(EnglishDateTime.AtRegex)
         self._ish_regex: Pattern = RegExpUtility.get_safe_reg_exp(EnglishDateTime.IshRegex)
