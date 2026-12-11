@@ -192,6 +192,10 @@ class EnglishDateTime(BaseDateTimeResource):
     PeriodHourNumRegex = '\\b(?<hour>twenty(\\s+(one|two|three|four))?|eleven|twelve|thirteen|fifteen|eighteen|(four|six|seven|nine)(teen)?|zero|one|two|three|five|eight|ten)\\b'
     ConnectNumRegex = f'\\b{BaseDateTime.HourRegex}(?<min>[0-5][0-9])\\s*{DescRegex}'
     TimeRegexWithDotConnector = f'({BaseDateTime.HourRegex}(\\s*\\.\\s*){BaseDateTime.MinuteRegex})'
+    SpacedTimeRegex = f'(?<![/\\\\\\-.])\\b{BaseDateTime.HourRegex}\\s+{BaseDateTime.MinuteRegex}\\s*{DescRegex}'
+    SpacedTimeNoDescRegex = (
+        f'(?:^\\s*|(?<=\\bat\\s+)){BaseDateTime.HourRegex}\\s+{BaseDateTime.MinuteRegex}(?=\\s*[.?!]?\\s*$)'
+    )
     TimeRegex1 = (
         f'\\b({TimePrefix}\\s+)?({WrittenTimeRegex}|{HourNumRegex}|{BaseDateTime.HourRegex})(\\s*|[.]){DescRegex}'
     )
