@@ -1,4 +1,4 @@
-"""Tests for English times written without a colon, as speech-to-text often returns them (e.g. "2 30")."""
+"""Tests for English times written without a colon, as speech-to-text returns them ("2 30")."""
 
 import unittest
 
