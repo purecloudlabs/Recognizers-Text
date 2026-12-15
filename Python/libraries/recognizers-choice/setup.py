@@ -11,7 +11,7 @@ def read(fname):
 
 
 NAME = 'recognizers-text-choice-genesys'
-VERSION = '1.1.50'
+VERSION = '1.1.51'
 REQUIRES = ['recognizers-text-genesys', 'regex', 'grapheme']
 
 setup(
